@@ -1,5 +1,3 @@
-This package is licensed under The MIT License (MIT)
-
 Copyright © 2020 Odessa Limited
 [https://github.com/Odessa-Limited](https://github.com/Odessa-Limited)
 
